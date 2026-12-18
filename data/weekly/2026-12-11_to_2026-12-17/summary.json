@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "source": "cloudflare_graphql",
+  "period_utc": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "roster": 517,
+  "any_confirmed_sites": 387,
+  "confirmed_site_days": 2053,
+  "missing_site_days": 1566,
+  "mixed_coverage_confirmed_pv": 36355,
+  "mixed_coverage_confirmed_visits": 29409,
+  "fixed_cohort_sites": 0,
+  "fixed_cohort_pv": null,
+  "fixed_cohort_visits": null,
+  "fixed_cohort_daily_avg_pv": null,
+  "fixed_cohort_daily_avg_visits": null,
+  "all_roster_complete": false,
+  "daily": [
+    {
+      "date": "2026-12-11",
+      "roster": 517,
+      "confirmed_sites": 0,
+      "missing_sites": 517,
+      "confirmed_pv": null,
+      "confirmed_visits": null,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-12",
+      "roster": 517,
+      "confirmed_sites": 343,
+      "missing_sites": 174,
+      "confirmed_pv": 6075,
+      "confirmed_visits": 4768,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-13",
+      "roster": 517,
+      "confirmed_sites": 338,
+      "missing_sites": 179,
+      "confirmed_pv": 6768,
+      "confirmed_visits": 5551,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-14",
+      "roster": 517,
+      "confirmed_sites": 344,
+      "missing_sites": 173,
+      "confirmed_pv": 6166,
+      "confirmed_visits": 4862,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-15",
+      "roster": 517,
+      "confirmed_sites": 348,
+      "missing_sites": 169,
+      "confirmed_pv": 6244,
+      "confirmed_visits": 5177,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-16",
+      "roster": 517,
+      "confirmed_sites": 342,
+      "missing_sites": 175,
+      "confirmed_pv": 5548,
+      "confirmed_visits": 4495,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    },
+    {
+      "date": "2026-12-17",
+      "roster": 517,
+      "confirmed_sites": 338,
+      "missing_sites": 179,
+      "confirmed_pv": 5554,
+      "confirmed_visits": 4556,
+      "fixed_cohort_sites": 0,
+      "fixed_cohort_pv": null,
+      "fixed_cohort_visits": null
+    }
+  ]
+}

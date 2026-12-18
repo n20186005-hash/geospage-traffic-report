@@ -1,0 +1,4675 @@
+{
+  "schema": 1,
+  "source": "cloudflare_graphql",
+  "date": "2026-12-14",
+  "start_utc": "2026-12-14T00:00:00Z",
+  "end_utc_exclusive": "2026-12-15T00:00:00Z",
+  "summary": {
+    "roster": 517,
+    "confirmed_sites": 344,
+    "missing_sites": 173,
+    "confirmed_pv": 6166,
+    "confirmed_visits": 4862,
+    "statuses": {
+      "exact": 344,
+      "no_record": 168,
+      "partial_interval": 1,
+      "api_error": 4
+    }
+  },
+  "rows": [
+    {
+      "domain": "168mallmanila.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "18peaks.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 32,
+      "visits": 24,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "85skytower.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "aberdeenpromenade.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 31,
+      "visits": 30,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "adalajstepwell.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "ahpoongsentul.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "airportbrunei.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "alatoosquare.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "alcazabadealmeria.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "alunbatam.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "alunpandeglang.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "alyoshamonument.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "amswaterpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "angelspoolbali.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "aramaruskywalk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "areopagushillathens.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "arkasvobodyukrayinskohonarodu.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "asosanjo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 57,
+      "visits": 40,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "asovolcano.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 52,
+      "visits": 44,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "aspendostheater.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 16,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "atuelcanyonargentina.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "aussichtspunkthallstatt.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ayumizakipark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "baguiobotanicalgarden.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 69,
+      "visits": 54,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "baguionightmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 28,
+      "visits": 24,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "baishajialighthouse.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "balconsdemadrid.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "bandaijima.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bangpainpalace.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 31,
+      "visits": 28,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "banguiwindmills.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "banyumalabali.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "baywalkmanila.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "beigangoldstreet.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 38,
+      "visits": 30,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bengalurufort.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bhubingpalace.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "biffsquarebusan.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bijinbayashi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bilarmanmadeforest.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bosquepopularelprado.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "bremenmarketsquare.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "bridgeofsighslima.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "brokenbeach.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "brokenchairgeneva.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "buddhaparkvientiane.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 15,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "bukitsimar.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "buracona.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "burnhamparkbaguio.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 24,
+      "visits": 24,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cagsawaruins.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 34,
+      "visits": 29,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "calderoncuenca.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "callecrisologo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 24,
+      "visits": 24,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "caminodecrucespanama.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "capecavogreco.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "caracascablecar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cascadadetobera.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cascadasdetocoihue.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cascadavelodenovia.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "castelodevimianzo.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "castillodesalgar.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "castleofkruja.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cataratasbrasil.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cathedralparkchisinau.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cebucarbon.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 33,
+      "visits": 29,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "centralescalator.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "centralparkalajuela.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "centralshaheedminar.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "centrohistoricodeevora.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "centrotioyacu.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cerroverdeelsalvador.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cetatuiapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chandragiritop.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chandrimaudyan.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chaoanouvongpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chaporafort.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chewjetty.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 40,
+      "visits": 31,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chiangkhanwalkingstreet.com",
+      "date": "2026-12-14",
+      "status": "partial_interval",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "chiangmainightbazaar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 21,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chiangraibazaar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 33,
+      "visits": 26,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chitrakotefalls.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "chocolatehillsbohol.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "chotdaebawi.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "chuacau.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "chunqiupavilions.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cihoufort.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cijinlaojie.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 87,
+      "visits": 43,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "claytunneldalat.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "cocoravalleycolombia.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 78,
+      "visits": 53,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cogonmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "colonialighthouse.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "conmarket.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "corbubeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "costaneractes.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "crabcatwalk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cristoconcordia.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cruzdelcondor.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "cubiletehill.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 27,
+      "visits": 27,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "daejeonmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "daewangampark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "dainampark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "dakengtrails.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 90,
+      "visits": 59,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "dalseongpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "damnoensaduakthailand.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 17,
+      "visits": 16,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "dassamfall.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "davaocrocodilepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 87,
+      "visits": 42,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "daxiriversidepark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "dehradunzoo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "delhigatelahore.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "devilsgateelsalvador.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 32,
+      "visits": 25,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "devilstearsbali.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "devisfall.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "dhaulistupa.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "dinglicliffsmalta.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "diquepiscuyaco.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "diukivskyisad.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "divinosalvadordelmundo.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "divisoriamallph.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 33,
+      "visits": 31,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "donapaulagoa.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "dongpirangvillage.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "dongshi.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "dubovyyhay.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "elosoyelmadrono.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "encarnacionbeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "erasmusbrug.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "erawanshrine.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 58,
+      "visits": 52,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "erliaosunrise.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 226,
+      "visits": 144,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "espanasquare.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "esslingencastle.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "estanquederetiro.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "expiatoriopark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "faisalmasjid.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "farodelamarina.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "farodelaserena.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "faromarina.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "fatehpursikrifort.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fengbintropic.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "firsttadamibridge.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "fontainesaintmichel.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fortmarlborough.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fortrotterdam.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fortsanpedrocebu.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 39,
+      "visits": 35,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "freedomsquaretbilisi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fuentecibeles.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fuertelambert.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "fukuyamacastlepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 26,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gabayluneta.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gamagoritakeshima.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ganmonrock.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gargantadeldiablo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gatbawi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gayastreet.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 34,
+      "visits": 32,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "geomilevpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "gethsemaneil.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "giantkhanstatue.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gijangmarket.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "gnjungangmarket.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "gokarnamainbeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "golgharpatna.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "goryoshrine.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 60,
+      "visits": 56,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gotugujogja.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "grandearcheparis.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 33,
+      "visits": 32,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "greatsaltflat.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gregoryparkmap.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "guachimontonesteuchitlan.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "guanxipingtai.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 28,
+      "visits": 25,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "guayaquilhistoricalpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "gullfossiceland.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "gyeongdongmkt.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "hachimanzaka.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "haitianyixian.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hakusankoen.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "haneulparkguide.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hanmarket.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "herculescave.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 18,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hiranonohama.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 25,
+      "visits": 20,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hitomesenbonzakura.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "horreocarnota.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "houtanjing.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hsinchuchenghuang.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hualienportbridge.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "huaqiaofishmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 18,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "huascaranpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "hverir.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "hyuhyuam.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "igorotstonepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 26,
+      "visits": 23,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "imjingakpeacepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "inamuragasaki.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "ingapircaecuador.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "iquiquereloj.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "irbidcentermall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 46,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "islasmalvinasushuaia.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "jagalawaterfall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "jakartahistory.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "janjanyokocho.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 92,
+      "visits": 65,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "jardimluisdecamoes.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "jembatangentala.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "jiaobanshanpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "jigokunozoki.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 68,
+      "visits": 54,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "jimmypark.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "jinnahpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "jinshibutterflygarden.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "johnogroatssignpost.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "kailasaverul.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kalnieciuparkas.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "kaohsiungcentralpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 65,
+      "visits": 50,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kaohsiungplantgarden.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 16,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kashiyayokocho.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "katakaibeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "keelungmaritimeplaza.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "kepcrabmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kerisjambi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "khaosokpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 68,
+      "visits": 64,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kingabdullahpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kinmenguide.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 40,
+      "visits": 31,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kinmenzongbingshu.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 42,
+      "visits": 34,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kirkjufellsfoss.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kitakatasakura.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kofukueki.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "kongenshave.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 21,
+      "visits": 21,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kourionamphitheater.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "krabiwatthamsuea.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 19,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "krakusmound.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "kronenburgerpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "krubasrivichaimonument.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kuahjetty.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 19,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kupittaapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "kwaibridge.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lachocolateraecuador.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "lahorefort.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "laketazawa.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lakeviewparkguide.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "laollacordoba.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "larecova.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lariojapark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "lataiskandar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lekuresicastle.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "letnapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "limbototower.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "littleindiakl.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "longtandachi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "longtengbridge.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 61,
+      "visits": 42,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "losdostemplos.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "loveparklima.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 24,
+      "visits": 24,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "loveriver.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 65,
+      "visits": 43,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lowdermilkbeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "lunarstonemaplepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "madinahcentralpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "maekachanhotspring.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 35,
+      "visits": 33,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "maekhacanal.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mahaneyehuda.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "mahoganybeachroatan.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "mahoganybeef.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "manopunta.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "marcidoscorais.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 16,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "marronnierparkkorea.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "martiuspark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "matsuyamacentralpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 24,
+      "visits": 17,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mazarequaid.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 40,
+      "visits": 20,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mccaigstoweroban.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "megurosakurabridge.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "meishanpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 53,
+      "visits": 40,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mercado4asuncion.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mercadosanpedro.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "meudonforest.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mikaerinotaki.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mimosusogawa.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "minarepakistan.com",
+      "date": "2026-12-14",
+      "status": "api_error",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "miradorchico.com",
+      "date": "2026-12-14",
+      "status": "api_error",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "miradorsurpark.com",
+      "date": "2026-12-14",
+      "status": "api_error",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "mktlibertad.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "mobarapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "mokotowskiepark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "monastower.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "monbridgethailand.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "monsarazcastle.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "montazapalace.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 44,
+      "visits": 35,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "montesanpedro.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "monumenhi.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "monumensd.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "monumentoalpipila.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "morrocoynationalpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "morskieokolake.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "mubarakiyasouk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 17,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "munnarrose.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "murayamareservoir.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "muttrahsouk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "myeongdongmkt.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "nagahamakaihin.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "nanfangaolookout.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "nanliaooldharbor.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "naritapagoda.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "neelkanthrishikesh.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "nutibarasculpturepark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "oaraiseasidepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "oceanariumrosarioislands.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "odaibastatueofliberty.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "ofukazawa.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "oldbridgeheidelberg.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "oldvenetianportchania.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ollantaytamboruins.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 60,
+      "visits": 53,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "omerailwaypark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "oshbazaar.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ouzoudfalls.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ovechfortress.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "owlforestschool.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pagaruyung.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "paicanyon.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "palaceubud.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "panfilovpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "pantaicarocok.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "pantaimerdeka.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "parcduthabor.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "parcmunicipaldeluxembourg.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "parianmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "parquebicentenarioquito.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquecentralgranada.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquedelasaludpy.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "parquedelesteguia.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquedinosauriosorizaba.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquejipiro.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquesanpio.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "parquesantander.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pasarkhadijahkb.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 23,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pasarkraftangankk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "paseocosta.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "patuxai.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 18,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pearlstreetwalk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pedraarpoador.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "penangheritage.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 26,
+      "visits": 20,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "penglaiwarehouses.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "petrovaradinfortressclock.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pettahfloating.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "phathatluang.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "philaetemples.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "philippinearenaguide.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "phnompenhnightmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "picklatrinidad.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 65,
+      "visits": 51,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pingdongyeshi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 18,
+      "visits": 16,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pingtungpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 39,
+      "visits": 39,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pinuspengger.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "piuraplazadearmas.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "playaarboletes.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "playagrandelicanray.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "playalamalagueta.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazaayacucho.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazabaquerizo.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazacajamarca.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazacolonarg.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazadefranciapanama.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazadelahispanidad.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazadelarevolucioncuba.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazahumahuaca.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazajuanbaron.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazalaserena.com",
+      "date": "2026-12-14",
+      "status": "api_error",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "plazaliberacion.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazasanmartinarg.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazasargento.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazasotomayor.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazavenezuela.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "plazoletadeloszocalos.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "pontehercilio.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 46,
+      "visits": 27,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pontochopark.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "portasantiagomelaka.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 25,
+      "visits": 25,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "portsaidferry.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 24,
+      "visits": 20,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pozosazulescolombia.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "praiabelapitimbu.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "presernovtrg.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "princesgardensofia.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "princesstgardens.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "pubstreetsiemreap.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 21,
+      "visits": 15,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pucaradetilcara.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "puertodecolonia.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "puertoprincesabaywalk.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "pykaralake.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "pylibridge.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "qingcaolake.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 22,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "qingshuigeothermal.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 17,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "queensparksavannahpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "quisqueyastadium.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "raghadanforest.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "rajabhakti.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 18,
+      "visits": 16,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "rajghatdelhi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 28,
+      "visits": 27,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "renyitandam.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "repubblicaflr.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "reservamerlo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "robindrosorobor.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "rosevalleyparkchisinau.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "royalpalacepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "royalpalacephnompenh.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 64,
+      "visits": 57,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "rubjergknude.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ruddafpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "russianmonumentsofia.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "ryumonfalls.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sacsayhuamanruins.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "saigocave.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 17,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "saintnaummonastery.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 30,
+      "visits": 28,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "saitoyu.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 92,
+      "visits": 76,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sakuranomiyakoen.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "salinasyarenalesdesanpedrodelpinatar.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "sambisari.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "sanamluangbangkok.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 21,
+      "visits": 21,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sanjosecentralmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 61,
+      "visits": 53,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sanmartinsquarelima.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 18,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sanqimeijing.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "santamariapier.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sarzhynyar.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "senbapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "setumbuhill.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "shakarparian.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "shifenwaterfall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "shimengreatlawn.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "shinotsupark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "shirakawapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "shuizhenforestpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 75,
+      "visits": 54,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sianokvalley.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "siargaocloud9.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sibucentralmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sigismundscolumn.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "sinpomarket.org",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "sinquerimfort.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "siringmenara.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "siweinightmarket.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "skopjeoldbazaar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 25,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sokapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 43,
+      "visits": 23,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "songhaepark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "srartcenter.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 13,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "srimahabodhi.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "sritisoudho.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "stephenthegreatcentralpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "stgeorgessquaremalta.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "stjovankaneo.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "suikyotenmangu.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 57,
+      "visits": 50,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sulepagoda.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "sunnybeachamusementpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "supadioairport.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "suropatipark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tagaytaypicnicgrove.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 82,
+      "visits": 75,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tamanayunbali.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 34,
+      "visits": 22,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tamanjepun.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tanjungarubeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tanjungemasmuar.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 35,
+      "visits": 31,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "taoyuannightmarket.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tarokotianxiang.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 12,
+      "visits": 12,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tatakacoupletree.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tbilisipeacebridge.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "teatrojuarez.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 267,
+      "visits": 103,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tenjinfureai.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "terbalikpenang.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "thaphaegatechiangmai.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "theblueeyealbania.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "thetriumphalarchchisinau.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "thienmupagoda.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "threekingsmonument.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 9,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tiangongtan.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tigerhillsunrise.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tirolesamiradordelsol.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "tofurock.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tomislavsquare.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "tongfenggurong.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "tonglianggurong.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "toultompong.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "trigoniontower.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "trinomamall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 106,
+      "visits": 83,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tritonsfountainmalta.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "tsarsimeongardenplovdiv.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "tsewuwaterfall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tsukinomiyapark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tsunoshima.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 35,
+      "visits": 27,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "tugukhatulistiwa.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "twelveangledstone.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 21,
+      "visits": 21,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "uedacastle.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 16,
+      "visits": 10,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "uniriisquare.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "valledelalunabolivia.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 10,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "valleyofthemillspark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "vaserock.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "venicecanalsla.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 38,
+      "visits": 34,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "vientianemarkets.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 18,
+      "visits": 16,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "visitmaekampong.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 92,
+      "visits": 62,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "visitplazadelosmariachis.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "visitpontadapiedade.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "visitputeriharbour.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 68,
+      "visits": 36,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wachirathanwaterfall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wadinamarwaterfall.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wallsofcartagena.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 2,
+      "visits": 2,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wanggaoliao.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 92,
+      "visits": 79,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wanglongpi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wanniancanyon.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "warsawbarbican.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "warsawuprisingmonument.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "watchiangman.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "watphnompenh.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 20,
+      "visits": 11,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wayangmuseum.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 32,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "weiwumimi.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 17,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "westviewsanandres.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "willowcreekhoodoos.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "windyhillkorea.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "wrightpark.org",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 9,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "xiluobridge.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 21,
+      "visits": 17,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "xinfengmangrove.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 11,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "xinhualaojie.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 39,
+      "visits": 28,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "xinpuoldstreet.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 18,
+      "visits": 15,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "xishuikeng.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "yahikopark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yasakapagodakyoto.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 5,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yeonggeumjeongpavilion.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yeongildaebeach.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 14,
+      "visits": 14,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yeosupochast.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "yercaudlake.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "youthhillplovdiv.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "yuanlingardenecopark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 23,
+      "visits": 18,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yuanlinpark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 8,
+      "visits": 8,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yueyingtanxin.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 3,
+      "visits": 3,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yulintianti.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 19,
+      "visits": 15,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "yunlaiviewpoint.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "zahirmosque.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "zempoalanationalpark.com",
+      "date": "2026-12-14",
+      "status": "no_record",
+      "pv": null,
+      "visits": null,
+      "method": "verified_archive",
+      "segments": 0
+    },
+    {
+      "domain": "zemuncitypark.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "zenigatasandcoin.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 15,
+      "visits": 13,
+      "method": "verified_archive",
+      "segments": 1
+    },
+    {
+      "domain": "zinnekepis.com",
+      "date": "2026-12-14",
+      "status": "exact",
+      "pv": 6,
+      "visits": 6,
+      "method": "verified_archive",
+      "segments": 1
+    }
+  ]
+}

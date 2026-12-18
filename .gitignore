@@ -1,0 +1,9 @@
+# Never commit local operational state, credentials, logs, caches, or temporary files.
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+__pycache__/
+data/.lock
