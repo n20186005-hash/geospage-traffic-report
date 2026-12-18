@@ -4,6 +4,7 @@
   "date": "2026-12-17",
   "start_utc": "2026-12-17T00:00:00Z",
   "end_utc_exclusive": "2026-12-18T00:00:00Z",
+  "generated_utc": "2026-12-18T13:18:42Z",
   "summary": {
     "roster": 517,
     "confirmed_sites": 338,
@@ -41,8 +42,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "aberdeenpromenade.com",
@@ -68,8 +69,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "airportbrunei.com",
@@ -77,8 +78,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "alatoosquare.com",
@@ -95,8 +96,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "alunbatam.com",
@@ -104,8 +105,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "alunpandeglang.com",
@@ -122,8 +123,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "amswaterpark.com",
@@ -140,8 +141,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "aramaruskywalk.com",
@@ -158,8 +159,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "arkasvobodyukrayinskohonarodu.com",
@@ -167,8 +168,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "asosanjo.com",
@@ -194,8 +195,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 5
     },
     {
       "domain": "atuelcanyonargentina.com",
@@ -203,8 +204,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "aussichtspunkthallstatt.com",
@@ -212,8 +213,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "ayumizakipark.com",
@@ -248,8 +249,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "balconsdemadrid.com",
@@ -257,8 +258,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "bandaijima.com",
@@ -284,8 +285,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "banyumalabali.com",
@@ -293,8 +294,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "baywalkmanila.com",
@@ -365,8 +366,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "bremenmarketsquare.com",
@@ -374,8 +375,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "bridgeofsighslima.com",
@@ -383,8 +384,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "brokenbeach.org",
@@ -392,8 +393,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "brokenchairgeneva.com",
@@ -401,8 +402,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "buddhaparkvientiane.com",
@@ -419,8 +420,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "buracona.com",
@@ -455,8 +456,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "callecrisologo.com",
@@ -473,8 +474,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "capecavogreco.com",
@@ -482,8 +483,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "caracascablecar.com",
@@ -500,8 +501,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cascadasdetocoihue.com",
@@ -518,8 +519,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "castelodevimianzo.com",
@@ -536,8 +537,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "castleofkruja.com",
@@ -545,8 +546,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cataratasbrasil.com",
@@ -563,8 +564,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cebucarbon.com",
@@ -590,8 +591,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "centralshaheedminar.com",
@@ -599,8 +600,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "centrohistoricodeevora.com",
@@ -608,8 +609,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "centrotioyacu.com",
@@ -617,8 +618,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cerroverdeelsalvador.com",
@@ -626,8 +627,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cetatuiapark.com",
@@ -635,8 +636,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     },
     {
       "domain": "chandragiritop.com",
@@ -662,8 +663,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     },
     {
       "domain": "chaporafort.com",
@@ -743,8 +744,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "chunqiupavilions.com",
@@ -779,8 +780,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "cocoravalleycolombia.com",
@@ -815,8 +816,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "corbubeach.com",
@@ -824,8 +825,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "costaneractes.com",
@@ -887,8 +888,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "dainampark.com",
@@ -896,8 +897,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "dakengtrails.com",
@@ -932,8 +933,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "davaocrocodilepark.com",
@@ -950,8 +951,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "dehradunzoo.com",
@@ -995,8 +996,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "dhaulistupa.com",
@@ -1013,8 +1014,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "diquepiscuyaco.com",
@@ -1031,8 +1032,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "divinosalvadordelmundo.com",
@@ -1040,8 +1041,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "divisoriamallph.com",
@@ -1058,8 +1059,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "dongpirangvillage.com",
@@ -1085,8 +1086,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "elosoyelmadrono.com",
@@ -1094,8 +1095,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "encarnacionbeach.com",
@@ -1139,8 +1140,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "esslingencastle.com",
@@ -1148,8 +1149,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "estanquederetiro.com",
@@ -1157,8 +1158,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "expiatoriopark.com",
@@ -1175,8 +1176,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "farodelamarina.com",
@@ -1193,8 +1194,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "faromarina.org",
@@ -1274,8 +1275,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "fuentecibeles.com",
@@ -1319,8 +1320,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "ganmonrock.com",
@@ -1364,8 +1365,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "gethsemaneil.com",
@@ -1391,8 +1392,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "gnjungangmarket.com",
@@ -1400,8 +1401,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "gokarnamainbeach.com",
@@ -1436,8 +1437,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "grandearcheparis.com",
@@ -1472,8 +1473,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "guanxipingtai.com",
@@ -1490,8 +1491,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "gullfossiceland.com",
@@ -1589,8 +1590,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "houtanjing.com",
@@ -1634,8 +1635,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "hverir.com",
@@ -1724,8 +1725,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     },
     {
       "domain": "jakartahistory.com",
@@ -1751,8 +1752,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "jembatangentala.com",
@@ -1760,8 +1761,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "jiaobanshanpark.com",
@@ -1805,8 +1806,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "johnogroatssignpost.com",
@@ -1814,8 +1815,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "kailasaverul.com",
@@ -1877,8 +1878,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "kepcrabmarket.com",
@@ -1895,8 +1896,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "khaosokpark.com",
@@ -1958,8 +1959,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "kongenshave.com",
@@ -1976,8 +1977,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "krabiwatthamsuea.com",
@@ -1994,8 +1995,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "kronenburgerpark.com",
@@ -2003,8 +2004,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "krubasrivichaimonument.com",
@@ -2048,8 +2049,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "lahorefort.org",
@@ -2075,8 +2076,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "laollacordoba.com",
@@ -2120,8 +2121,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "letnapark.com",
@@ -2129,8 +2130,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     },
     {
       "domain": "limbototower.com",
@@ -2138,8 +2139,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "littleindiakl.com",
@@ -2156,8 +2157,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "longtengbridge.com",
@@ -2174,8 +2175,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "loveparklima.com",
@@ -2219,8 +2220,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "maekachanhotspring.com",
@@ -2246,8 +2247,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "mahoganybeachroatan.com",
@@ -2255,8 +2256,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "mahoganybeef.com",
@@ -2264,8 +2265,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "manopunta.com",
@@ -2300,8 +2301,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "matsuyamacentralpark.com",
@@ -2327,8 +2328,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "megurosakurabridge.com",
@@ -2399,8 +2400,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "miradorchico.com",
@@ -2417,8 +2418,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "mktlibertad.com",
@@ -2426,8 +2427,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "mobarapark.com",
@@ -2444,8 +2445,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "monastower.com",
@@ -2471,8 +2472,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "montazapalace.com",
@@ -2489,8 +2490,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "monumenhi.com",
@@ -2498,8 +2499,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "monumensd.com",
@@ -2507,8 +2508,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "monumentoalpipila.com",
@@ -2516,8 +2517,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "morrocoynationalpark.com",
@@ -2525,8 +2526,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "morskieokolake.com",
@@ -2534,8 +2535,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "mubarakiyasouk.com",
@@ -2552,8 +2553,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "murayamareservoir.com",
@@ -2579,8 +2580,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "nagahamakaihin.com",
@@ -2633,8 +2634,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "oaraiseasidepark.com",
@@ -2651,8 +2652,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "odaibastatueofliberty.com",
@@ -2678,8 +2679,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "oldvenetianportchania.com",
@@ -2687,8 +2688,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "ollantaytamboruins.com",
@@ -2705,8 +2706,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "oshbazaar.org",
@@ -2732,8 +2733,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "owlforestschool.com",
@@ -2750,8 +2751,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "paicanyon.com",
@@ -2777,8 +2778,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "pantaicarocok.com",
@@ -2786,8 +2787,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "pantaimerdeka.com",
@@ -2804,8 +2805,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     },
     {
       "domain": "parcmunicipaldeluxembourg.com",
@@ -2831,8 +2832,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "parquecentralgranada.com",
@@ -2840,8 +2841,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "parquedelasaludpy.com",
@@ -2858,8 +2859,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "parquedinosauriosorizaba.com",
@@ -2867,8 +2868,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "parquejipiro.com",
@@ -2876,8 +2877,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "parquesanpio.com",
@@ -2984,8 +2985,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "phathatluang.com",
@@ -3056,8 +3057,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "piuraplazadearmas.com",
@@ -3065,8 +3066,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "playaarboletes.com",
@@ -3074,8 +3075,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "playagrandelicanray.com",
@@ -3092,8 +3093,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazaayacucho.com",
@@ -3101,8 +3102,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazabaquerizo.com",
@@ -3110,8 +3111,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazacajamarca.com",
@@ -3137,8 +3138,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazadelahispanidad.com",
@@ -3146,8 +3147,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazadelarevolucioncuba.com",
@@ -3155,8 +3156,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazahumahuaca.com",
@@ -3173,8 +3174,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "plazalaserena.com",
@@ -3236,8 +3237,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "pontehercilio.com",
@@ -3281,8 +3282,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "praiabelapitimbu.com",
@@ -3308,8 +3309,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "princesstgardens.com",
@@ -3317,8 +3318,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "pubstreetsiemreap.com",
@@ -3362,8 +3363,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "pylibridge.com",
@@ -3371,8 +3372,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "qingcaolake.com",
@@ -3398,8 +3399,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "quisqueyastadium.com",
@@ -3407,8 +3408,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "raghadanforest.com",
@@ -3416,8 +3417,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "rajabhakti.com",
@@ -3479,8 +3480,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "royalpalacepark.com",
@@ -3515,8 +3516,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "russianmonumentsofia.com",
@@ -3524,8 +3525,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "ryumonfalls.com",
@@ -3587,8 +3588,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "sambisari.com",
@@ -3632,8 +3633,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "santamariapier.com",
@@ -3650,8 +3651,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "senbapark.com",
@@ -3731,8 +3732,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "siargaocloud9.org",
@@ -3758,8 +3759,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "sinpomarket.org",
@@ -3767,8 +3768,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "sinquerimfort.com",
@@ -3785,8 +3786,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "siweinightmarket.com",
@@ -3794,8 +3795,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "skopjeoldbazaar.com",
@@ -3839,8 +3840,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "sritisoudho.com",
@@ -3848,8 +3849,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "stephenthegreatcentralpark.com",
@@ -3857,8 +3858,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "stgeorgessquaremalta.com",
@@ -3866,8 +3867,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "stjovankaneo.com",
@@ -3902,8 +3903,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "supadioairport.com",
@@ -4001,8 +4002,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "teatrojuarez.com",
@@ -4046,8 +4047,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "thetriumphalarchchisinau.com",
@@ -4055,8 +4056,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "thienmupagoda.com",
@@ -4091,8 +4092,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tirolesamiradordelsol.com",
@@ -4118,8 +4119,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tongfenggurong.com",
@@ -4127,8 +4128,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tonglianggurong.com",
@@ -4154,8 +4155,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "trinomamall.com",
@@ -4172,8 +4173,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tsarsimeongardenplovdiv.com",
@@ -4181,8 +4182,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tsewuwaterfall.com",
@@ -4199,8 +4200,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "tsunoshima.org",
@@ -4262,8 +4263,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "vaserock.com",
@@ -4271,8 +4272,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "venicecanalsla.com",
@@ -4307,8 +4308,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "visitpontadapiedade.com",
@@ -4316,8 +4317,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "visitputeriharbour.com",
@@ -4388,8 +4389,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "warsawuprisingmonument.com",
@@ -4397,8 +4398,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "watchiangman.com",
@@ -4442,8 +4443,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "willowcreekhoodoos.com",
@@ -4451,8 +4452,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "windyhillkorea.com",
@@ -4514,8 +4515,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "yahikopark.com",
@@ -4559,8 +4560,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "yercaudlake.com",
@@ -4577,8 +4578,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "yuanlingardenecopark.com",
@@ -4631,8 +4632,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "zempoalanationalpark.com",
@@ -4640,8 +4641,8 @@
       "status": "no_record",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "direct",
+      "segments": 1
     },
     {
       "domain": "zemuncitypark.com",
@@ -4667,8 +4668,8 @@
       "status": "partial_interval",
       "pv": null,
       "visits": null,
-      "method": "verified_archive",
-      "segments": 0
+      "method": "split",
+      "segments": 4
     }
   ]
 }
