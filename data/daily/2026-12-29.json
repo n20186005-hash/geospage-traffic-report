@@ -4,7 +4,7 @@
   "date": "2026-12-29",
   "start_utc": "2026-12-29T00:00:00Z",
   "end_utc_exclusive": "2026-12-30T00:00:00Z",
-  "generated_utc": "2026-12-30T09:19:24Z",
+  "generated_utc": "2026-12-31T09:25:08Z",
   "summary": {
     "roster": 517,
     "confirmed_sites": 453,
@@ -592,7 +592,7 @@
       "pv": null,
       "visits": null,
       "method": "split",
-      "segments": 4
+      "segments": 2
     },
     {
       "domain": "centralshaheedminar.com",
