@@ -4,16 +4,16 @@
   "date": "2026-12-31",
   "start_utc": "2026-12-31T00:00:00Z",
   "end_utc_exclusive": "2027-01-01T00:00:00Z",
-  "generated_utc": "2027-01-01T09:45:26Z",
+  "generated_utc": "2027-01-02T09:07:37Z",
   "summary": {
     "roster": 517,
-    "confirmed_sites": 435,
-    "missing_sites": 82,
-    "confirmed_pv": 11905,
-    "confirmed_visits": 9407,
+    "confirmed_sites": 441,
+    "missing_sites": 76,
+    "confirmed_pv": 11986,
+    "confirmed_visits": 9460,
     "statuses": {
-      "exact": 435,
-      "no_record": 82
+      "exact": 441,
+      "no_record": 76
     }
   },
   "rows": [
@@ -1658,9 +1658,9 @@
     {
       "domain": "igorotstonepark.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 44,
+      "visits": 24,
       "method": "direct",
       "segments": 1
     },
@@ -1685,9 +1685,9 @@
     {
       "domain": "ingapircaecuador.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 7,
+      "visits": 7,
       "method": "direct",
       "segments": 1
     },
@@ -1712,18 +1712,18 @@
     {
       "domain": "islasmalvinasushuaia.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 20,
+      "visits": 12,
       "method": "direct",
       "segments": 1
     },
     {
       "domain": "jagalawaterfall.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 4,
+      "visits": 4,
       "method": "direct",
       "segments": 1
     },
@@ -1748,18 +1748,18 @@
     {
       "domain": "jardimluisdecamoes.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 5,
+      "visits": 5,
       "method": "direct",
       "segments": 1
     },
     {
       "domain": "jembatangentala.com",
       "date": "2026-12-31",
-      "status": "no_record",
-      "pv": null,
-      "visits": null,
+      "status": "exact",
+      "pv": 1,
+      "visits": 1,
       "method": "direct",
       "segments": 1
     },
